@@ -46,3 +46,7 @@ We kept the code deliberately simple to limit on-call surface, but before produc
 
 **Legal Matter Error Capture Go Error Capture Legaltech Go M: Observability**
 - **Legal Matter Error Capture Go Error Capture Legaltech Go M:** Capture on the server (`POST /v1/errors/capture`); scrub PII before sending. Flags (`/v1/flags`), metrics (`/v1/metrics`), and logs (`/v1/logs`) are separate modules that share the same key.
+
+## Further reading
+
+- [Node.js Error Logs: 3 Attribution Checks Before SaaS Slack Webhook Alerts](docs/node-js-error-logs-3-attribution-checks-before-sa-ng34pl.md)
